@@ -138,12 +138,14 @@
       "name": "The World of HALO by Dark Horse - referral",
       "link": "https://humblebundleinc.sjv.io/9VRQRW",
       "expiration": "2027-01-07T09:00:00.000Z",
+      "title": "Comic Bundle",
       "showDeadline": true
     },
     {
       "name": "The Robotech Collection by Titan Comics - referral",
       "link": "https://humblebundleinc.sjv.io/B5rAjL",
       "expiration": "2027-01-06T09:00:00.000Z",
+      "title": "Comic Bundle",
       "showDeadline": true
     }
   ],
@@ -169,11 +171,15 @@
     {
       "name": "KCC 11 change log - YouTube",
       "link": "https://youtu.be/-1XjpmIapBY?si=K6RKTZpa_phz_E6B",
+      "title": "YouTube",
+      "icon": "youtube",
       "expiration": "2027-12-14T18:00:00.000Z"
     },
     {
       "name": "KCC 12/13 change log - YouTube",
       "link": "https://youtu.be/11T16H-5X50?si=mq4ClCJUIEPcXRiP",
+      "title": "YouTube",
+      "icon": "youtube",
       "expiration": "2027-12-14T18:00:00.000Z"
     },
     {
@@ -232,18 +238,24 @@
       "name": "2024 Kindles and older up to firmware 5.20.3.0.2 can be jailbroken for better manga viewing - YouTube",
       "link": "https://youtu.be/BeknuIfW-dE?si=p83G6NejmXM4dnjj",
       "expiration": "2027-11-10T18:00:00.000Z",
+      "title": "YouTube",
+      "icon": "youtube",
       "showDeadline": false
     },
     {
       "name": "Kindle Jailbreak and KOReader setup tutorial in 5 minutes - YouTube",
       "link": "https://youtu.be/94x0BQZp8L0",
       "expiration": "2027-11-10T18:00:00.000Z",
+      "title": "YouTube",
+      "icon": "youtube",
       "showDeadline": false
     },
     {
       "name": "Add brick protection to your Kindle, especially for buggy firmware 5.20+ - YouTube",
       "link": "https://youtu.be/cyNsBEL41YE?si=JFzPS9dwORV10Zcc",
       "expiration": "2027-11-10T18:00:00.000Z",
+      "title": "YouTube",
+      "icon": "youtube",
       "showDeadline": false
     },
     {
